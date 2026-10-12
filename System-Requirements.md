@@ -1,6 +1,6 @@
-#Software Required
+# Software Required
 .
-#Hardware Required
+# Hardware Required
 .
-#Browser/Platform Requirements
+# Browser/Platform Requirements
 .
